@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Plaksha%20Arora&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=BCA%20Student%20%7C%20Aspiring%20Data%20Analyst&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Plaksha%20Arora&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=BCA%20Student&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Decisions;Python+%7C+SQL+%7C+Tableau+Enthusiast;Building+Real-World+Analytics+Projects;Open+to+Data+Analyst+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=600&lines=Python+%7C+SQL+%7C+JavaScript+%7C+PHP;Building+Real-World+Tech+Projects;Curious+About+Data%2C+Web%2C+and+Beyond;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Analyst%20Internships-7dd3fc?style=for-the-badge&logo=github)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Internships%20%26%20Entry--Level%20Roles-7dd3fc?style=for-the-badge&logo=github)
 
 <img src="https://komarev.com/ghpvc/?username=plaksharora&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/plaksharora?label=FOLLOWERS&style=for-the-badge&color=7dd3fc" alt="Followers"/>
@@ -21,12 +21,12 @@
 
 ```ts
 const plaksha = {
-  title: "BCA Student | Aspiring Data Analyst",
+  title: "BCA Student",
   stack: ["Python", "SQL", "Excel", "Tableau", "MySQL", "MongoDB", "PHP", "JavaScript", "C", "Git", "GitHub"],
   launchedProjects: ["Restaurant Business Intelligence Dashboard"],
   certifications: ["IBM Data Analyst: Career Preparation"],
-  status: "Building data analytics projects and strengthening Python, SQL, and visualization skills",
-  openTo: "Data Analyst internships and entry-level analytics roles",
+  status: "Building projects and strengthening my skills across programming, databases, and visualization",
+  openTo: "Internships and entry-level roles in tech",
 };
 ```
 
